@@ -9,11 +9,11 @@ _Last updated: 2026-12-07_
 - Phase 0 plan delivered: repository, access, structure, governance, roadmap, missing requirements, discovery questions, preliminary technology and hosting recommendation.
 - Repository `Meirk-Solutions-Inc/meirk-website` created (public) by the product owner.
 - Repository access granted to Claude via the GitHub App.
+- Repository settings hardened and verified (2026-12-07): secret scanning, push protection, Dependabot alerts and security updates, private vulnerability reporting, `protect-main` ruleset (PR required, no force push, no deletion), squash-only merges, auto-delete merged branches, wiki and projects off.
 
 ## In progress
 
 - Phase 0 foundation pull request (this document's first version).
-- Repository settings hardening (secret scanning, push protection, Dependabot, `main` ruleset, squash-only merges). Must be applied by the product owner in GitHub Settings.
 
 ## Next
 
