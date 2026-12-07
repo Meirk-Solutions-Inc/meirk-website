@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+.wrangler/
+
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+
+# Logs and caches
+*.log
+npm-debug.log*
+.cache/
+coverage/
+playwright-report/
+test-results/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
