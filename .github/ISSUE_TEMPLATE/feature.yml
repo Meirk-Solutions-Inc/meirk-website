@@ -1,0 +1,22 @@
+name: Feature or change request
+description: Propose a new feature or a change to how the site works
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Business problem or goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact, risk and cost (CAD)
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How will we know it works?
