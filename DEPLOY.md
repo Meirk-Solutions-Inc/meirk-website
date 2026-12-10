@@ -1,15 +1,19 @@
 # Deploy checklist — Meirk Solutions website
 
+## Live preview (already created)
+
+Cloudflare account: `Mkushimo@meirksolutions.com`  
+Pages project: `meirk-website`
+
+- Production URL: https://meirk-website.pages.dev/
+- Latest production deploy: https://c67c8fa1.meirk-website.pages.dev
+- Feature preview: https://feat-brochure-site.meirk-website.pages.dev
+
+Custom domain `meirksolutions.com` is **not** attached yet (approval-gated; must preserve Google Workspace MX/SPF/DKIM/DMARC).
+
 ## 1. GitHub repo
 
-Repo: `Meirk-Solutions-Inc/meirk-website`
-
-```bash
-gh auth login
-gh repo create Meirk-Solutions-Inc/meirk-website --private --source=. --remote=origin --push
-```
-
-Use `--public` instead of `--private` if you want the marketing site source public.
+Repo: `Meirk-Solutions-Inc/meirk-website` (exists). Brochure scaffold PR: https://github.com/Meirk-Solutions-Inc/meirk-website/pull/4
 
 ## 2. Formspree (contact form)
 
