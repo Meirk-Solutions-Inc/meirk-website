@@ -1,8 +1,8 @@
 # Project Status
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-10_
 
-**Current phase:** Phase 1 – Business Discovery (in progress)
+**Current phase:** Phase 3 – Branding and UI/UX Design (starting)
 
 ## Completed
 
@@ -12,16 +12,19 @@ _Last updated: 2026-12-07_
 - Phase 0 foundation merged (PR #1).
 - Phase 1 discovery: service portfolio and positioning approved (D7 to D9).
 - Email DNS fixed: MX typo corrected and DMARC (p=none) added.
+- Launch scope approved (D10): 13 pages, booking and contact flow, public email info@meirksolutions.com (Google Group).
+- Phase 2 requirements approved (D11 to D14): [requirements](requirements/phase-2-requirements.md).
 - Repository settings hardened and verified (2026-12-07): secret scanning, push protection, Dependabot alerts and security updates, private vulnerability reporting, `protect-main` ruleset (PR required, no force push, no deletion), squash-only merges, auto-delete merged branches, wiki and projects off.
 
 ## In progress
 
-- Launch scope draft (pages, lead flow, privacy approach) awaiting product owner review.
+- Phase 3: 2 to 3 brand directions (logo concept, colours, fonts).
 
 ## Next
 
-- Product owner answers launch scope questions Q1 to Q5.
-- Phase 2: requirements document; Phase 3: brand directions and wireframes.
+- Product owner picks a brand direction; then wireframes for Home, one division page and Contact.
+- Product owner: Google Calendar booking page, founder notes and headshot.
+- Legal review: gather fixed-fee quotes closer to launch (D14).
 - Review DMARC reports in 2 to 4 weeks, then move to p=quarantine.
 
 ## Blockers
@@ -30,7 +33,7 @@ _Last updated: 2026-12-07_
 
 ## Open decisions
 
-- Launch scope Q1 to Q5 (pages, reply-time promise, business name usage, founder photo, public email). See [decision-log.md](decision-log.md) for decisions made.
+- Brand direction (Phase 3). See [decision-log.md](decision-log.md) for decisions made.
 
 ## Open questions
 
@@ -41,9 +44,9 @@ _Last updated: 2026-12-07_
 | Phase | Status |
 | --- | --- |
 | 0. Project Foundation | Done |
-| 1. Business Discovery | In progress |
-| 2. Requirements Analysis | Not started |
-| 3. Branding and UI/UX Design | Not started |
+| 1. Business Discovery | Done |
+| 2. Requirements Analysis | Done |
+| 3. Branding and UI/UX Design | In progress |
 | 4. Architecture and Technology Selection | Not started |
 | 5. Development | Not started |
 | 6. DevOps and Security | Not started |
