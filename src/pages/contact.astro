@@ -30,7 +30,7 @@ const submitted = Astro.url.searchParams.get("submitted") === "1";
               <p style="margin-bottom: 0">
                 Thanks — we will reply to your email shortly. If it is urgent,
                 write directly to{" "}
-                <a href="mailto:hello@meirksolutions.com">hello@meirksolutions.com</a>.
+                <a href="mailto:info@meirksolutions.com">info@meirksolutions.com</a>.
               </p>
             </div>
           ) : (
@@ -41,25 +41,40 @@ const submitted = Astro.url.searchParams.get("submitted") === "1";
 
               <label>
                 Name
-                <input type="text" name="name" required autocomplete="name" />
+                <input type="text" name="name" required autocomplete="name" maxlength="120" />
               </label>
               <label>
                 Work email
-                <input type="email" name="email" required autocomplete="email" />
+                <input type="email" name="email" required autocomplete="email" maxlength="254" />
               </label>
               <label>
-                Company
-                <input type="text" name="company" autocomplete="organization" />
+                Business name
+                <input type="text" name="company" autocomplete="organization" maxlength="160" />
               </label>
               <label>
-                How can we help?
-                <textarea name="message" rows="6" required placeholder="Stack, current pain, timeline…" />
+                What do you need help with?
+                <select name="need" required>
+                  <option value="">Select one</option>
+                  <option>Managed IT</option>
+                  <option>Cloud</option>
+                  <option>Websites</option>
+                  <option>Cybersecurity</option>
+                  <option>DevOps / SRE</option>
+                  <option>Automation</option>
+                  <option>Email &amp; collaboration</option>
+                  <option>Data / BI</option>
+                  <option>Not sure</option>
+                </select>
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="6" required maxlength="5000" placeholder="What is going wrong today, and what does success look like?" />
+              </label>
+              <label style="display:flex; gap:0.6rem; align-items:flex-start; font-weight:500;">
+                <input type="checkbox" name="privacy_consent" required style="margin-top:0.35rem;" />
+                <span>I agree Meirk Solutions Inc. may contact me about this enquiry. See the <a href="/privacy">Privacy Policy</a>.</span>
               </label>
               <button class="button button-solid" type="submit">Send message</button>
-              <p class="form-note">
-                By submitting, you agree we may contact you about your inquiry.
-                See our <a href="/privacy">Privacy Policy</a>.
-              </p>
               {
                 formspreeId === "YOUR_FORM_ID" && (
                   <p class="form-note">
@@ -79,11 +94,12 @@ const submitted = Astro.url.searchParams.get("submitted") === "1";
           Prefer inbox-to-inbox?
         </p>
         <p>
-          <a href="mailto:hello@meirksolutions.com">hello@meirksolutions.com</a>
+          <a href="mailto:info@meirksolutions.com">info@meirksolutions.com</a>
         </p>
         <p class="muted">
-          Google Workspace is already in place for Meirk Solutions Inc — form
-          submissions can forward there once Formspree is connected.
+          Form submissions should deliver to the Google Workspace group
+          <strong>info@meirksolutions.com</strong> once Formspree (or a Pages
+          Function) is connected. Booking link can replace the primary CTA when ready.
         </p>
       </aside>
     </div>

@@ -1,0 +1,27 @@
+name: Content change
+description: Update wording, images or page content
+labels: [content]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or section
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current content
+  - type: textarea
+    id: new
+    attributes:
+      label: New content
+    validations:
+      required: true
+  - type: checkboxes
+    id: claims
+    attributes:
+      label: Accuracy
+      options:
+        - label: The new content makes no unverifiable claims (testimonials, statistics, certifications, partnerships)
+          required: true
