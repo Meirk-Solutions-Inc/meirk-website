@@ -1,0 +1,47 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About"
+  description="Meirk Solutions Inc is a Canadian consultancy helping SMBs with DevOps, SRE, and practical IT operations."
+>
+  <section class="page-hero">
+    <div class="container">
+      <h1>About Meirk Solutions Inc</h1>
+      <p>
+        A Canada-based consultancy built by an engineer who works across
+        software delivery, DevOps, and SRE.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 1rem">
+    <div class="container split">
+      <div>
+        <h2>Why we exist</h2>
+        <p>
+          Small and medium businesses often need production discipline —
+          reliable deploys, clear ownership, secure defaults — but do not need
+          a 50-person platform org.
+        </p>
+        <p>
+          Meirk Solutions bridges that gap: practical architecture, automation,
+          and reliability practices you can keep running after the engagement.
+        </p>
+        <p class="muted">
+          Registered business: Meirk Solutions Inc (Canada).
+        </p>
+      </div>
+      <aside class="panel">
+        <h3>Working style</h3>
+        <ul class="muted" style="margin: 0; padding-left: 1.1rem">
+          <li>Prefer declarative infrastructure and GitOps where it fits</li>
+          <li>Document decisions so your team owns the system</li>
+          <li>Optimize for reliability and security before cleverness</li>
+          <li>Keep cost and operational load honest for SMB teams</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

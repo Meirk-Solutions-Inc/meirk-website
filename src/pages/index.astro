@@ -1,0 +1,94 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Meirk Solutions Inc"
+  description="Practical DevOps, SRE, and IT consulting for Canadian small and medium businesses. Stabilize systems, reduce risk, ship with confidence."
+>
+  <section class="hero">
+    <div class="hero-atmosphere" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="brand-hero">Meirk Solutions</p>
+      <h1>Reliable IT for growing businesses.</h1>
+      <p>
+        DevOps, SRE, and cloud consulting that keeps your systems secure,
+        observable, and ready to scale — without enterprise overhead.
+      </p>
+      <div class="cta-row">
+        <a class="button button-primary" href="/contact">Book a consult</a>
+        <a class="button button-secondary" href="/services">View services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>What we help you run</h2>
+        <p>
+          Focused engagements for SMBs that need production-grade practices
+          without a full platform team.
+        </p>
+      </div>
+
+      <div class="service-list">
+        <article class="service-item" style="animation-delay: 0.05s">
+          <span class="service-index">01</span>
+          <div>
+            <h3>DevOps & delivery</h3>
+            <p>
+              CI/CD, infrastructure as code, and release processes that ship
+              safely and repeatedly.
+            </p>
+          </div>
+        </article>
+        <article class="service-item" style="animation-delay: 0.12s">
+          <span class="service-index">02</span>
+          <div>
+            <h3>SRE & reliability</h3>
+            <p>
+              Monitoring, alerting, incident readiness, and uptime practices
+              that match how your business actually operates.
+            </p>
+          </div>
+        </article>
+        <article class="service-item" style="animation-delay: 0.19s">
+          <span class="service-index">03</span>
+          <div>
+            <h3>Cloud & security foundations</h3>
+            <p>
+              GCP-friendly architecture, least-privilege access, backups, and
+              hardening for systems that must stay available.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="container split">
+      <div class="section-head" style="margin-bottom: 0">
+        <h2>Built for SMBs that need clarity</h2>
+        <p>
+          You get practical recommendations, implementation support, and
+          documentation your team can own — not a black-box engagement.
+        </p>
+        <div class="cta-row">
+          <a class="button button-solid" href="/about">About Meirk</a>
+        </div>
+      </div>
+      <aside class="panel">
+        <h3>Typical first conversation</h3>
+        <p class="muted">
+          Current pain points, hosting footprint, release process, and where
+          reliability or security risk is highest. Then a clear next step.
+        </p>
+        <p style="margin-bottom: 0">
+          <a href="/contact">Request an intro call</a>
+        </p>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

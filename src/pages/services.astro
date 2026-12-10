@@ -1,0 +1,73 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const services = [
+  {
+    title: "DevOps enablement",
+    body: "Pipeline design, environment promotion, infrastructure as code (Terraform), and delivery workflows that reduce manual release risk.",
+  },
+  {
+    title: "Site reliability",
+    body: "SLIs/SLOs, actionable alerting, runbooks, on-call readiness, and post-incident learning tailored to small teams.",
+  },
+  {
+    title: "Cloud architecture (GCP)",
+    body: "Right-sized GCP foundations: networking, identity, Workload Identity patterns, Secret Manager, and cost-aware design.",
+  },
+  {
+    title: "Kubernetes / GKE advisory",
+    body: "Cluster hygiene, GitOps with ArgoCD/Helm, resource sizing, probes, and production readiness reviews.",
+  },
+  {
+    title: "CI/CD & GitHub Actions",
+    body: "Secure pipelines with OIDC to cloud, image scanning, immutable tags, and branch protections that fit your team.",
+  },
+  {
+    title: "IT operations for SMBs",
+    body: "Backup strategy, access reviews, documentation, vendor stack guidance, and day-2 operations that stay maintainable.",
+  },
+];
+---
+
+<BaseLayout
+  title="Services"
+  description="DevOps, SRE, cloud, and IT consulting services from Meirk Solutions Inc for Canadian small and medium businesses."
+>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Services</h1>
+      <p>
+        Engagements that improve how you build, run, and recover systems —
+        scoped to what an SMB can actually operate.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 1rem">
+    <div class="container service-list">
+      {
+        services.map((service, index) => (
+          <article class="service-item" style={`animation-delay: ${0.05 + index * 0.06}s`}>
+            <span class="service-index">{String(index + 1).padStart(2, "0")}</span>
+            <div>
+              <h3>{service.title}</h3>
+              <p>{service.body}</p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="container panel">
+      <h2 style="font-size: 1.6rem">How engagements usually start</h2>
+      <p class="muted">
+        A short discovery call, a written findings note, and a proposed
+        engagement (advisory, hands-on implementation, or a mix). Pricing is
+        scoped per engagement — no surprise retainers unless you want one.
+      </p>
+      <a class="button button-solid" href="/contact">Talk through your stack</a>
+    </div>
+  </section>
+</BaseLayout>

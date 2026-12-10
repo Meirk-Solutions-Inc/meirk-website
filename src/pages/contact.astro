@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const formspreeId = import.meta.env.PUBLIC_FORMSPREE_ID || "YOUR_FORM_ID";
+const formAction = `https://formspree.io/f/${formspreeId}`;
+const submitted = Astro.url.searchParams.get("submitted") === "1";
+---
+
+<BaseLayout
+  title="Contact"
+  description="Contact Meirk Solutions Inc to discuss DevOps, SRE, or IT consulting for your business."
+>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>
+        Tell us what you run today and where you want more reliability,
+        security, or delivery speed.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 1rem">
+    <div class="container split">
+      <div class="panel">
+        {
+          submitted ? (
+            <div class="success">
+              <h2 style="font-size: 1.35rem">Message received</h2>
+              <p style="margin-bottom: 0">
+                Thanks — we will reply to your email shortly. If it is urgent,
+                write directly to{" "}
+                <a href="mailto:hello@meirksolutions.com">hello@meirksolutions.com</a>.
+              </p>
+            </div>
+          ) : (
+            <form class="form" method="POST" action={formAction}>
+              <input type="hidden" name="_subject" value="Meirk Solutions website inquiry" />
+              <input type="hidden" name="_next" value={`${Astro.site}contact/?submitted=1`} />
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+              <label>
+                Name
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>
+                Work email
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" autocomplete="organization" />
+              </label>
+              <label>
+                How can we help?
+                <textarea name="message" rows="6" required placeholder="Stack, current pain, timeline…" />
+              </label>
+              <button class="button button-solid" type="submit">Send message</button>
+              <p class="form-note">
+                By submitting, you agree we may contact you about your inquiry.
+                See our <a href="/privacy">Privacy Policy</a>.
+              </p>
+              {
+                formspreeId === "YOUR_FORM_ID" && (
+                  <p class="form-note">
+                    Prototype note: set <code>PUBLIC_FORMSPREE_ID</code> before go-live
+                    (Formspree free tier), or use Workspace email forwarding.
+                  </p>
+                )
+              }
+            </form>
+          )
+        }
+      </div>
+
+      <aside>
+        <h2 style="font-size: 1.45rem">Direct email</h2>
+        <p class="muted">
+          Prefer inbox-to-inbox?
+        </p>
+        <p>
+          <a href="mailto:hello@meirksolutions.com">hello@meirksolutions.com</a>
+        </p>
+        <p class="muted">
+          Google Workspace is already in place for Meirk Solutions Inc — form
+          submissions can forward there once Formspree is connected.
+        </p>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
